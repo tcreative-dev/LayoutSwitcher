@@ -1,0 +1,3 @@
+# Keep GitHub's auto-generated release source archives empty.
+# This repository is the public project page only; app source code is never published.
+* export-ignore
